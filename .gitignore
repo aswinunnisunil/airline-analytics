@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Raw datasets (too large for GitHub)
+data/*.sqlite
+data/*.csv
+
+# dbt build artifacts & logs
+dbt_airline/target/
+dbt_airline/logs/
+dbt_airline/dbt_packages/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

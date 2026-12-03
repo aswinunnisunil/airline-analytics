@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: airline_processed
+    database: AIRLINE_DB
+    schema: PROCESSED
+    tables:
+      - name: flights_clean
+  - name: airline_raw
+    database: AIRLINE_DB
+    schema: RAW
+    tables:
+      - name: airports_raw
+      - name: aircrafts_raw
+      - name: ticket_flights_raw

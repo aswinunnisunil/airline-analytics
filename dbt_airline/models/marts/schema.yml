@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: fct_flights
+    columns:
+      - name: flight_id
+        tests:
+          - unique
+          - not_null
+      - name: otp_status
+        tests:
+          - accepted_values:
+              values: ['On-Time', 'Delayed', 'Not Departed']
